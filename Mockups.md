@@ -8,4 +8,6 @@
 ### Edit profile
 <img width="564.66" height="424.66" alt="image" src="https://github.com/user-attachments/assets/d16762be-be14-4d92-bfff-35382b57ed0d" /><br>
 
+### New user quiz
+<img width="623.33" height="405.33" alt="image" src="https://github.com/user-attachments/assets/95c06223-be2a-4b98-9d82-861f12df60c1" />
 
