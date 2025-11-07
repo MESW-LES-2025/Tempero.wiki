@@ -10,7 +10,7 @@ During this sprint, the team built and integrated the full authentication and on
 * User profile page displaying real-time data from profiles table.
 * Edit profile allowing users to update their own information.
 * Navigation bar that reacts to auth state (logged in vs logged out).
-* New User Quiz that introduces platform features.<br>
+* New User Quiz that determines the initial level of cooking of a user.<br>
 
 UX improvements include form validation, success/error messages, loading feedback and consistent Tailwind styling.
 
