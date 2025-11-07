@@ -27,3 +27,11 @@ We ended up implementing almost every one of them. The only one that is not fini
 
 
 ## Sprint retrospective
+### What went well?
+* The tasks were well assigned and the team had efficient collaboration. 
+* UI and UX consistency using Tailwind and reusable components.
+* Supabase integration was successful and stable.
+* The communication was efficient between all team members.
+
+### What should we do better next sprint?
+* Improve documentation flow.
