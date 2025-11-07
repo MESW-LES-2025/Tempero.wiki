@@ -19,7 +19,7 @@ In the beginning of this iteration, we planned to implement the features describ
 
 <img src="https://github.com/user-attachments/assets/a839667c-68a6-4b21-bf1d-47c6f00dfd7e" width="800"><br>
 
-We ended up implementing almost every one of them. The only one that is not finished yet is the profile page because the recepies and reviews are still hard coded and the page needs to show the number of followers and following.<br>
+We ended up implementing almost every one of them. The only one that is not finished yet is the profile page because the recepies and reviews are still hard coded and the page needs to show the number of followers and following. In total we completed 23 story points and 5 user stories.<br>
 
 <img width="862.66" height="573.33" alt="image" src="https://github.com/user-attachments/assets/82a6c308-866b-4d02-a27f-ac41a4aa9435" />
 
