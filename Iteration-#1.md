@@ -3,7 +3,15 @@
 ### Video/screencast/demo
 The demo video presents the functionalities implemented during Sprint #1, including account registration, login, profile page, edit profile page, initial quiz, navigation bar and Supabase integration.<br>
 ### Textual description
-Our **Sprint Goal** was to deliver user authentication and initial profile features so a user can register, log in and manage their profile for the first time.
+Our **Sprint Goal** was to deliver user authentication and initial profile features so a user can register, log in and manage their profile for the first time.<br>
+During this sprint, the team built and integrated the full authentication and onboarding flow:
+* Supabase authentication (sign-up, login, logout, reset password, confirmation email).
+* Persistent session handling in the frontend.
+* User profile page displaying real-time data from profiles table.
+* Edit profile allowing users to update their own information.
+* Navbar that reacts to auth state (logged in vs logged out).
+* New User Quiz that introduces platform features.<br>
+UX improvements include form validation, success/error messages, loading feedback and consistent Tailwind styling.
 
 ### Planned vs effective
 In the beginning of this iteration, we planned to implement the features described by the following user stories:<br>
