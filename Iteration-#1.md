@@ -3,7 +3,7 @@
 ### Video/screencast/demo
 The demo video presents the functionalities implemented during Sprint #1, including account registration, login, profile page, edit profile page, initial quiz, navigation bar and Supabase integration.<br>
 ### Textual description
-Our **Sprint Goal** was to deliver user authentication and initial profile features so a user can register, log in and manage their profile for the first time.<br>
+The **goal for this sprint** was to deliver user authentication and initial profile features so a user can register, login and manage their profile for the first time.<br>
 During this sprint, the team built and integrated the full authentication and onboarding flow:
 * Supabase authentication (sign-up, login, logout, reset password, confirmation email).
 * Persistent session handling in the frontend.
