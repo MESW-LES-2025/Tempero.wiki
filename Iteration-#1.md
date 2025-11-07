@@ -2,6 +2,8 @@
 ## Sprint review
 ### Video/screencast/demo
 The demo video presents the functionalities implemented during Sprint #1, including account registration, login, profile page, edit profile page, initial quiz, navigation bar and Supabase integration.<br>
+[Tempero-Demo.mp4](https://github.com/MESW-LES-2025/Tempero/blob/main/Tempero-Demo.mp4)
+
 ### Textual description
 The **goal for this sprint** was to deliver user authentication and initial profile features so a user can register, login and manage their profile for the first time.<br>
 During this sprint, the team built and integrated the full authentication and onboarding flow:
