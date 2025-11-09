@@ -45,3 +45,7 @@ We ended up implementing almost every one of them. The only one that is not fini
 
 ### What should we do better next sprint?
 * Improve documentation flow.
+
+### What is still puzzling us 
+During this sprint, we realized there are still some uncertainties regarding our deployment and media strategy.
+We’re not yet sure how we’ll store and serve images efficiently, whether to rely fully on Supabase Storage or integrate an external CDN.  And we also haven’t decided how to publish the website, since Supabase doesn’t host frontends directly. We’re considering options like Vercel or Netlify for deployment.
