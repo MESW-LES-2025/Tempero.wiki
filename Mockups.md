@@ -15,7 +15,7 @@
 <img width="697.33" height="452.66" alt="image" src="https://github.com/user-attachments/assets/e349f471-65d6-4f09-9d73-d5af729c5c82" />
 
 ### Search page
-<img width="710.66" height="462.66" alt="image" src="https://github.com/user-attachments/assets/05fef682-f84d-43a8-a945-c1ed4f544765" />
+<img width="711.33" height="461.33" alt="image" src="https://github.com/user-attachments/assets/ac14d640-62d7-4f0b-923a-5e38dd3fc6c4" />
 
 
 
