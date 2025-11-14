@@ -11,4 +11,11 @@
 ### New user quiz
 <img width="623.33" height="405.33" alt="image" src="https://github.com/user-attachments/assets/8450a31f-029e-4ba5-8ab0-2ee8e2fb3d0a" />
 
+### Profile page
+<img width="697.33" height="452.66" alt="image" src="https://github.com/user-attachments/assets/e349f471-65d6-4f09-9d73-d5af729c5c82" />
+
+### Search page
+<img width="710.66" height="462.66" alt="image" src="https://github.com/user-attachments/assets/05fef682-f84d-43a8-a945-c1ed4f544765" />
+
+
 
