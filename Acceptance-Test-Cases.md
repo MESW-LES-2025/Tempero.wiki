@@ -1,26 +1,179 @@
-| User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail |
-|-------------|----------------|------------|----------------|------------|------------|------------------|----------------|------------|
-| [Register](https://github.com/MESW-LES-2025/B/issues/19) | Verify registration with valid inputs | Check that new users can register and are redirected | User is not logged in; email is new | 1. Navigate to **Register** page<br>2. Enter valid email and password<br>3. Click **Register**<br>4. Observe confirmation message<br>5. Confirm redirection to **Login** | Email: `newuser@tempero.test`<br>Password: `Test@1234` | Account is created successfully and user is redirected to login | As expected | Pass |
-|  | Verify registration handles invalid inputs | Check that empty or invalid fields block registration | User is not logged in | 1. Navigate to **Register** page<br>2. Leave fields blank or enter invalid data<br>3. Click **Register**<br>4. Observe error message | Email: `invalid`<br>Password: `123` | Registration is rejected with a validation message | Error message displayed | Fail |
-| [Login](https://github.com/MESW-LES-2025/B/issues/20) | Verify login with valid credentials | Check that users with correct credentials can log in | User account exists and user is logged out | 1. Navigate to **Login** page<br>2. Enter correct credentials<br>3. Click **Login**<br>4. Observe redirection | Email: `newuser@tempero.test`<br>Password: `Test@1234` | User is authenticated and redirected to homepage | Login successful | Pass |
-|  | Verify login fails with incorrect credentials | Check that wrong credentials cause login failure | User account exists | 1. Navigate to **Login** page<br>2. Enter incorrect email or password<br>3. Click **Login**<br>4. Observe error | Email: `newuser@tempero.test`<br>Password: `WrongPass` | Login is rejected and error message is displayed | Error message displayed | Fail |
-| [Follow other users](https://github.com/MESW-LES-2025/B/issues/1) | Verify follow/unfollow functionality | Check that a user can follow another user and the button updates accordingly | User must be logged in and viewing another user's profile they do not follow | 1. Enter correct email<br>2. Enter correct password<br>3. Click **Login**<br>4. Navigate to another user’s profile<br>5. Click **Follow**<br>6. Observe the button changes to **Unfollow** | Profile of user B (not followed) | Button updates and user becomes followed | As expected | Pass |
-| [Edit a recipe](https://github.com/MESW-LES-2025/B/issues/2) | Verify editing functionality | Check that only recipe owner can edit recipe | User is logged in with created recipes | 1. Log in<br>2. Navigate to “My Recipes”<br>3. Select a recipe<br>4. Click “Edit”<br>5. Modify fields<br>6. Save | Recipe ID: 1024 | Recipe updates and reflects new data | Updated successfully | Pass |
-| [Delete a recipe](https://github.com/MESW-LES-2025/B/issues/3) | Verify deletion functionality | Check that only recipe owner can delete recipe | User is logged in with created recipes | 1. Log in<br>2. Open “My Recipes”<br>3. Select recipe<br>4. Click “Delete”<br>5. Confirm deletion | Recipe ID: 1058 | Recipe is removed permanently | Deleted successfully | Pass |
-| [Create a thematic list](https://github.com/MESW-LES-2025/B/issues/4) | Verify thematic list creation | Check that users can create a named themed list | User is logged in | 1. Log in<br>2. Navigate to “My Lists”<br>3. Click “Create List”<br>4. Fill in name & theme<br>5. Add recipes<br>6. Save | “Quick Healthy Dinners” | List saved and visible | Created correctly | Pass |
-| [Progress Visualization](https://github.com/MESW-LES-2025/B/issues/6) | Verify progress display | Check that activity level is shown accurately | User has activity history | 1. Log in<br>2. Go to “Progress” or “Profile”<br>3. Observe progress | 10 uploads, 5 comments | Progress reflects activity | Shown correctly | Pass |
-| [Upload a recipe](https://github.com/MESW-LES-2025/B/issues/7) | Verify recipe upload | Check that full recipe can be uploaded | User is logged in | 1. Log in<br>2. Go to “Upload Recipe”<br>3. Enter all fields<br>4. Click submit | Chocolate Cake<br>Medium<br>45 min | Recipe visible and accessible | Uploaded correctly | Pass |
-| [View other users's profiles](https://github.com/MESW-LES-2025/B/issues/8) | Verify viewing profiles | Check that users can view other profiles | User logged in; others have content | 1. Log in<br>2. Search for user<br>3. Open profile<br>4. Review content | User @foodie123 | Recipes/lists/activity visible | Displayed correctly | Pass |
-| [List of favorite recipes](https://github.com/MESW-LES-2025/B/issues/9) | Verify favorites list | Check that user can save private favorites | User logged in | 1. Log in<br>2. Open a recipe<br>3. Click “Add to Favorites”<br>4. Open My Favorites | Recipe ID 2109 | Recipe added privately | Works correctly | Pass |
-| [Skill Based recipe suggestions](https://github.com/MESW-LES-2025/B/issues/10) | Verify suggestions accuracy | Check that recipes match user skill level | User logged in with skill set | 1. Log in<br>2. Go to “Suggested Recipes”<br>3. Review list | User skill: Intermediate | Suggested difficulty matches | Correct | Pass |
-| [Comment on reviews](https://github.com/MESW-LES-2025/B/issues/11) | Verify comment posting | Check that users can post comments | User logged in; a review exists | 1. Log in<br>2. Open recipe<br>3. Select review<br>4. Write comment<br>5. Post | Review ID 305 | Comment appears under review | Posted successfully | Pass |
-| [New user quiz](https://github.com/MESW-LES-2025/B/issues/12) | Verify quiz assignment | Check that quiz assigns correct level | New account created | 1. Register<br>2. Take quiz<br>3. Submit<br>4. View level | Intermediate answers | Skill assigned and stored | Assigned correctly | Pass |
-| [User feed](https://github.com/MESW-LES-2025/B/issues/13) | Verify feed updates | Check that followed users’ recipes show in feed | User logged in and follows someone | 1. Log in<br>2. Followed user posts<br>3. Refresh feed | User A posts “Pasta” | Appears in feed | Correct | Pass |
-| [Profile Page](https://github.com/MESW-LES-2025/B/issues/14) | Verify profile display | Check that profile shows bio, recipes, lists, level | User logged in | 1. Log in<br>2. Open profile<br>3. Verify content | Bio, 5 recipes, 3 reviews | All visible correctly | Correct | Pass |
-| [Search recipes](https://github.com/MESW-LES-2025/B/issues/15) | Verify recipe search | Check filtering by title/author/level | User logged in | 1. Log in<br>2. Search recipes<br>3. Apply filters<br>4. View results | Pasta / John / Easy | Only matches shown | Correct results | Pass |
-| [Search users](https://github.com/MESW-LES-2025/B/issues/16) | Verify user search | Check filtering by name/skill/location | User logged in | 1. Log in<br>2. Go to user search<br>3. Apply filters | Maria / Advanced / Porto | Only matching users shown | Correct | Pass |
-| [Integrated Ingredients Delivery](https://github.com/MESW-LES-2025/B/issues/17) | Verify delivery integration | Check ordering missing ingredients | User logged in | 1. Log in<br>2. Open recipe<br>3. Select missing ingredients<br>4. Order | Tomatoes, Pasta | Redirect to delivery with items pre-filled | Correct | Pass |
-| [Achievement badges](https://github.com/MESW-LES-2025/B/issues/18) | Verify badge assignment | Check that badges trigger on milestones | User logged in | 1. Log in<br>2. Cook recipe<br>3. View profile | First recipe cooked | Badge visible on profile | Correct | Pass |
-| [Progression](https://github.com/MESW-LES-2025/B/issues/21) | Verify level progression | Check that level increases with cooked recipes | User logged in; recipes exist | 1. Log in<br>2. Cook several recipes<br>3. View level | 3 easy, 2 hard | Level updated | Correct | Pass |
-| [Edit profile](https://github.com/MESW-LES-2025/B/issues/22) | Verify profile editing | Check that name, bio, and photo update | User logged in | 1. Log in<br>2. Open Edit Profile<br>3. Modify fields<br>4. Save | Name: Mahmud<br>Bio: Cooking lover | Updated info shown | Correct | Pass |
-| [Review a recipe](https://github.com/MESW-LES-2025/B/issues/23) | Verify rating submission | Check rating of difficulty/time/quality | User logged in; recipe exists | 1. Log in<br>2. Open recipe<br>3. Select ratings<br>4. Submit | 4 / 3 / 5 | Ratings saved and averaged | Correct | Pass |
+# Acceptance Tests 
+
+## Register
+
+| User Story                                               | Test Scenario                              | Test Case                                             | Pre-Conditions                      | Test Step                                                                                                                                           | Test Data                                              | Expected Result                                                 | Actual Results          | Pass/Fail |
+| -------------------------------------------------------- | ------------------------------------------ | ----------------------------------------------------- | ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------- | ----------------------- | --------- |
+| [Register](https://github.com/MESW-LES-2025/B/issues/19) | Verify registration with valid inputs      | Check that new users can register and are redirected  | User is not logged in; email is new | 1. Navigate to Register page<br>2. Enter valid email and password<br>3. Click Register<br>4. Observe confirmation message<br>5. Confirm redirection | Email: `newuser@tempero.test`<br>Password: `Test@1234` | Account is created successfully and user is redirected to login | As expected             | Pass      |
+|                                                          | Verify registration handles invalid inputs | Check that empty or invalid fields block registration | User is not logged in               | 1. Navigate to Register page<br>2. Leave fields blank or enter invalid data<br>3. Click Register<br>4. Observe error                                | Email: `invalid`<br>Password: `123`                    | Registration is rejected with validation message                | Error message displayed | Fail      |
+
+---
+
+## Login
+
+| User Story                                            | Test Scenario                                 | Test Case                                | Pre-Conditions                        | Test Step                                                                                                    | Test Data                                              | Expected Result                      | Actual Results          | Pass/Fail |
+| ----------------------------------------------------- | --------------------------------------------- | ---------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------ | ----------------------- | --------- |
+| [Login](https://github.com/MESW-LES-2025/B/issues/20) | Verify login with valid credentials           | Check that registered users can log in   | User account exists and is logged out | 1. Navigate to Login page<br>2. Enter correct email and password<br>3. Click Login<br>4. Observe redirection | Email: `newuser@tempero.test`<br>Password: `Test@1234` | User is authenticated and redirected | Login successful        | Pass      |
+|                                                       | Verify login fails with incorrect credentials | Check that wrong credentials block login | User account exists                   | 1. Navigate to Login page<br>2. Enter wrong password<br>3. Click Login<br>4. Observe error message           | Email: `newuser@tempero.test`<br>Password: `WrongPass` | Login rejected with error message    | Error message displayed | Fail      |
+
+---
+
+## Follow Other Users
+
+| User Story                                                        | Test Scenario                        | Test Case                                                    | Pre-Conditions                                             | Test Step                                                                                                              | Test Data                     | Expected Result                                               | Actual Results | Pass/Fail |
+| ----------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------- | -------------- | --------- |
+| [Follow other users](https://github.com/MESW-LES-2025/B/issues/1) | Verify follow/unfollow functionality | Check that a user can follow another user and button updates | User logged in and viewing another user they do not follow | 1. Log in<br>2. Search for another user<br>3. Open profile<br>4. Click Follow<br>5. Observe button changes to Unfollow | User B profile (not followed) | User B added to following list and button updates to Unfollow | As expected    | Pass      |
+
+---
+
+## Edit a Recipe
+
+| User Story                                                   | Test Scenario                | Test Case                                      | Pre-Conditions                              | Test Step                                                                                            | Test Data       | Expected Result                      | Actual Results             | Pass/Fail |
+| ------------------------------------------------------------ | ---------------------------- | ---------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------ | -------------------------- | --------- |
+| [Edit a recipe](https://github.com/MESW-LES-2025/B/issues/2) | Verify editing functionality | Check that only recipe owner can edit a recipe | User logged in and owns at least one recipe | 1. Log in<br>2. Go to My Recipes<br>3. Select recipe<br>4. Click Edit<br>5. Modify fields<br>6. Save | Recipe ID: 1024 | Recipe updates and new details saved | Recipe edited successfully | Pass      |
+
+---
+
+## Delete a Recipe
+
+| User Story                                                     | Test Scenario                 | Test Case                                      | Pre-Conditions                              | Test Step                                                                                            | Test Data       | Expected Result                                    | Actual Results       | Pass/Fail |
+| -------------------------------------------------------------- | ----------------------------- | ---------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------------------------- | --------------- | -------------------------------------------------- | -------------------- | --------- |
+| [Delete a recipe](https://github.com/MESW-LES-2025/B/issues/3) | Verify deletion functionality | Check that only the recipe owner can delete it | User logged in and owns at least one recipe | 1. Log in<br>2. Navigate to My Recipes<br>3. Select recipe<br>4. Click Delete<br>5. Confirm deletion | Recipe ID: 1058 | Recipe permanently deleted and no longer displayed | Deleted successfully | Pass      |
+
+---
+
+## Create a Thematic List
+
+| User Story                                                            | Test Scenario                 | Test Case                                      | Pre-Conditions | Test Step                                                                                                                      | Test Data               | Expected Result                                 | Actual Results                | Pass/Fail |
+| --------------------------------------------------------------------- | ----------------------------- | ---------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------- | ----------------------------------------------- | ----------------------------- | --------- |
+| [Create a thematic list](https://github.com/MESW-LES-2025/B/issues/4) | Verify thematic list creation | Check that user can create a named themed list | User logged in | 1. Log in<br>2. Go to My Lists<br>3. Click Create New List<br>4. Enter name and theme<br>5. Add at least one recipe<br>6. Save | “Quick Healthy Dinners” | Themed list created and visible on user profile | Themed list created correctly | Pass      |
+
+---
+
+## Progress Visualization
+
+| User Story                                                            | Test Scenario           | Test Case                                            | Pre-Conditions                            | Test Step                                                                                | Test Data              | Expected Result                | Actual Results               | Pass/Fail |
+| --------------------------------------------------------------------- | ----------------------- | ---------------------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------- | ------------------------------ | ---------------------------- | --------- |
+| [Progress Visualization](https://github.com/MESW-LES-2025/B/issues/6) | Verify progress display | Check that progress indicator reflects user activity | User logged in with past activity actions | 1. Log in<br>2. Navigate to Profile or Progress page<br>3. Observe progress bar or level | 10 uploads, 5 comments | Progress matches user activity | Progress displayed correctly | Pass      |
+
+---
+
+## Upload a Recipe
+
+| User Story                                                     | Test Scenario        | Test Case                                      | Pre-Conditions | Test Step                                                                                                                | Test Data                          | Expected Result               | Actual Results               | Pass/Fail |
+| -------------------------------------------------------------- | -------------------- | ---------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------- | ----------------------------- | ---------------------------- | --------- |
+| [Upload a recipe](https://github.com/MESW-LES-2025/B/issues/7) | Verify recipe upload | Check that recipe with all fields uploads fine | User logged in | 1. Log in<br>2. Go to Upload Recipe<br>3. Fill in title, ingredients, photos, steps, difficulty, time<br>4. Click Submit | Chocolate Cake<br>Medium<br>45 min | Recipe visible to other users | Recipe uploaded successfully | Pass      |
+
+---
+
+## View Other Users' Profiles
+
+| User Story                                                                 | Test Scenario             | Test Case                                         | Pre-Conditions                      | Test Step                                                                                                  | Test Data       | Expected Result                                         | Actual Results      | Pass/Fail |
+| -------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------------- | ------------------- | --------- |
+| [View other users's profiles](https://github.com/MESW-LES-2025/B/issues/8) | Verify profile visibility | Check that users can view others’ public profiles | User logged in; others have content | 1. Log in<br>2. Search for another user<br>3. Open their profile<br>4. Review recipes, lists, and activity | User @foodie123 | Profile displays recipes, lists, and activity correctly | Displayed correctly | Pass      |
+
+---
+
+## List of Favorite Recipes
+
+| User Story                                                              | Test Scenario            | Test Case                                    | Pre-Conditions | Test Step                                                                                                  | Test Data       | Expected Result                          | Actual Results         | Pass/Fail |
+| ----------------------------------------------------------------------- | ------------------------ | -------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------- | --------------- | ---------------------------------------- | ---------------------- | --------- |
+| [List of favorite recipes](https://github.com/MESW-LES-2025/B/issues/9) | Verify favorites feature | Check that user can add recipes to favorites | User logged in | 1. Log in<br>2. Open a recipe<br>3. Click Add to Favorites<br>4. Navigate to My Favorites and verify entry | Recipe ID: 2109 | Recipe appears in private favorites list | Favorites working fine | Pass      |
+
+---
+
+## Skill-Based Recipe Suggestions
+
+| User Story                                                                                   | Test Scenario               | Test Case                                           | Pre-Conditions                     | Test Step                                                                          | Test Data                 | Expected Result                                 | Actual Results | Pass/Fail |
+| -------------------------------------------------------------------------------------------- | --------------------------- | --------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------- | ------------------------- | ----------------------------------------------- | -------------- | --------- |
+| [Skill Based recipe suggestions visualization](https://github.com/MESW-LES-2025/B/issues/10) | Verify suggestions accuracy | Check that suggested recipes match user skill level | User logged in with assigned skill | 1. Log in<br>2. Navigate to Suggested Recipes<br>3. Observe suggested recipes list | Skill level: Intermediate | Suggested recipes match or are near skill level | As expected    | Pass      |
+
+---
+
+## Comment on Reviews
+
+| User Story                                                         | Test Scenario                | Test Case                               | Pre-Conditions                  | Test Step                                                                              | Test Data                                            | Expected Result                                | Actual Results | Pass/Fail |
+| ------------------------------------------------------------------ | ---------------------------- | --------------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------- | -------------- | --------- |
+| [Comment on reviews](https://github.com/MESW-LES-2025/B/issues/11) | Verify comment functionality | Check that users can comment on reviews | User logged in; a review exists | 1. Log in<br>2. Open recipe<br>3. Select review<br>4. Write comment<br>5. Post comment | Review ID: 305<br>Comment: “I agree with your tips!” | Comment appears below the corresponding review | Comment posted | Pass      |
+
+---
+
+## New User Quiz
+
+| User Story                                                    | Test Scenario                | Test Case                                   | Pre-Conditions                      | Test Step                                                                    | Test Data                  | Expected Result                                | Actual Results     | Pass/Fail |
+| ------------------------------------------------------------- | ---------------------------- | ------------------------------------------- | ----------------------------------- | ---------------------------------------------------------------------------- | -------------------------- | ---------------------------------------------- | ------------------ | --------- |
+| [New user quiz](https://github.com/MESW-LES-2025/B/issues/12) | Verify quiz skill assignment | Check that quiz assigns correct skill level | New account with no skill level set | 1. Register<br>2. Complete quiz<br>3. Submit<br>4. View assigned skill level | Intermediate-level answers | Skill level assigned and saved in user profile | Assigned correctly | Pass      |
+
+---
+
+## User Feed
+
+| User Story                                                | Test Scenario       | Test Case                                           | Pre-Conditions                          | Test Step                                                     | Test Data                   | Expected Result        | Actual Results | Pass/Fail |
+| --------------------------------------------------------- | ------------------- | --------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------- | --------------------------- | ---------------------- | -------------- | --------- |
+| [User feed](https://github.com/MESW-LES-2025/B/issues/13) | Verify feed updates | Check that followed users' posts appear in the feed | User logged in and follows another user | 1. Log in<br>2. Followed user posts recipe<br>3. Refresh feed | User A posts “Pasta Recipe” | Recipe appears in feed | Displayed      | Pass      |
+
+---
+
+## Profile Page
+
+| User Story                                                   | Test Scenario              | Test Case                                             | Pre-Conditions | Test Step                                                                | Test Data                                             | Expected Result                                  | Actual Results      | Pass/Fail |
+| ------------------------------------------------------------ | -------------------------- | ----------------------------------------------------- | -------------- | ------------------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------------ | ------------------- | --------- |
+| [Profile Page](https://github.com/MESW-LES-2025/B/issues/14) | Verify profile information | Check that profile shows bio, recipes, reviews, level | User logged in | 1. Log in<br>2. Navigate to Profile page<br>3. Verify displayed sections | Bio: “Food lover”; 5 cooked recipes; 3 reviews; lvl 2 | Profile displays all required sections correctly | Displayed correctly | Pass      |
+
+---
+
+## Search Recipes
+
+| User Story                                                     | Test Scenario        | Test Case                                  | Pre-Conditions | Test Step                                                                   | Test Data                                   | Expected Result                               | Actual Results  | Pass/Fail |
+| -------------------------------------------------------------- | -------------------- | ------------------------------------------ | -------------- | --------------------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------- | --------------- | --------- |
+| [Search recipes](https://github.com/MESW-LES-2025/B/issues/15) | Verify recipe search | Check filtering by title, author, or level | User logged in | 1. Log in<br>2. Navigate to search<br>3. Enter filters<br>4. Execute search | Title: Pasta<br>Author: John<br>Level: Easy | Results contain only recipes matching filters | Correct results | Pass      |
+
+---
+
+## Search Users
+
+| User Story                                                   | Test Scenario      | Test Case                                      | Pre-Conditions | Test Step                                                                  | Test Data                  | Expected Result                     | Actual Results | Pass/Fail |
+| ------------------------------------------------------------ | ------------------ | ---------------------------------------------- | -------------- | -------------------------------------------------------------------------- | -------------------------- | ----------------------------------- | -------------- | --------- |
+| [Search users](https://github.com/MESW-LES-2025/B/issues/16) | Verify user search | Check filtering by name, skill level, location | User logged in | 1. Log in<br>2. Go to user search<br>3. Enter filters<br>4. Execute search | Maria<br>Advanced<br>Porto | Results display only matching users | Correct        | Pass      |
+
+---
+
+## Integrated Ingredients Delivery
+
+| User Story                                                                      | Test Scenario              | Test Case                          | Pre-Conditions | Test Step                                                                                  | Test Data       | Expected Result                                       | Actual Results           | Pass/Fail |
+| ------------------------------------------------------------------------------- | -------------------------- | ---------------------------------- | -------------- | ------------------------------------------------------------------------------------------ | --------------- | ----------------------------------------------------- | ------------------------ | --------- |
+| [Integrated Ingredients Delivery](https://github.com/MESW-LES-2025/B/issues/17) | Verify ingredient ordering | Check ordering missing ingredients | User logged in | 1. Log in<br>2. Open recipe<br>3. Select missing ingredients<br>4. Click Order Ingredients | Tomatoes, Pasta | Redirect to delivery with selected ingredients listed | Delivery opens correctly | Pass      |
+
+---
+
+## Achievement Badges
+
+| User Story                                                         | Test Scenario           | Test Case                                   | Pre-Conditions | Test Step                                        | Test Data           | Expected Result                      | Actual Results  | Pass/Fail |
+| ------------------------------------------------------------------ | ----------------------- | ------------------------------------------- | -------------- | ------------------------------------------------ | ------------------- | ------------------------------------ | --------------- | --------- |
+| [Achievement badges](https://github.com/MESW-LES-2025/B/issues/18) | Verify badge assignment | Check badge triggers on activity milestones | User logged in | 1. Log in<br>2. Cook a recipe<br>3. View profile | First cooked recipe | Badge awarded and visible on profile | Badge displayed | Pass      |
+
+---
+
+## Progression
+
+| User Story                                                  | Test Scenario            | Test Case                                    | Pre-Conditions                | Test Step                                                            | Test Data              | Expected Result                          | Actual Results | Pass/Fail |
+| ----------------------------------------------------------- | ------------------------ | -------------------------------------------- | ----------------------------- | -------------------------------------------------------------------- | ---------------------- | ---------------------------------------- | -------------- | --------- |
+| [Progression](https://github.com/MESW-LES-2025/B/issues/21) | Verify level progression | Check that level increases when cooking more | User logged in; recipes exist | 1. Log in<br>2. Cook multiple recipes<br>3. Check updated user level | 3 easy + 2 hard cooked | Level progresses according to difficulty | Updated        | Pass      |
+
+---
+
+## Edit Profile
+
+| User Story                                                   | Test Scenario          | Test Case                           | Pre-Conditions | Test Step                                                                | Test Data                            | Expected Result                       | Actual Results    | Pass/Fail |
+| ------------------------------------------------------------ | ---------------------- | ----------------------------------- | -------------- | ------------------------------------------------------------------------ | ------------------------------------ | ------------------------------------- | ----------------- | --------- |
+| [Edit profile](https://github.com/MESW-LES-2025/B/issues/22) | Verify profile editing | Check name, bio, and picture update | User logged in | 1. Log in<br>2. Open Edit Profile<br>3. Update fields<br>4. Save changes | Name “Mahmud”<br>Bio “Cooking lover” | Updated information shows immediately | Updated correctly | Pass      |
+
+---
+
+## Review a Recipe
+
+| User Story                                                      | Test Scenario        | Test Case                                     | Pre-Conditions | Test Step                                                            | Test Data                           | Expected Result                    | Actual Results | Pass/Fail |
+| --------------------------------------------------------------- | -------------------- | --------------------------------------------- | -------------- | -------------------------------------------------------------------- | ----------------------------------- | ---------------------------------- | -------------- | --------- |
+| [Review a recipe](https://github.com/MESW-LES-2025/B/issues/23) | Verify rating system | Check rating of difficulty, time, and quality | User logged in | 1. Log in<br>2. Open recipe<br>3. Select ratings<br>4. Submit review | Difficulty 4<br>Time 3<br>Quality 5 | Ratings saved and averages updated | Correct        | Pass      |
+
+---
