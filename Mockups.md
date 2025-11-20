@@ -17,5 +17,8 @@
 ### Search page
 <img width="711.33" height="461.33" alt="image" src="https://github.com/user-attachments/assets/ac14d640-62d7-4f0b-923a-5e38dd3fc6c4" />
 
+### Recipe page
+<img width="1513" height="982" alt="Captura de ecrã 2025-11-20, às 14 19 38" src="https://github.com/user-attachments/assets/2f34a38f-1033-4f45-85f5-871e36f749f3" />
+<img width="1513" height="982" alt="Captura de ecrã 2025-11-20, às 14 19 47" src="https://github.com/user-attachments/assets/fde91d35-d24b-46c0-93d8-c53bd70dc5a5" />
 
 
