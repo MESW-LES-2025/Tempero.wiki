@@ -126,7 +126,7 @@
 
 | User Story                                                     | Test Scenario        | Test Case                                  | Pre-Conditions | Test Step                                                                   | Test Data                                   | Expected Result                               | Actual Results  | Pass/Fail |
 | -------------------------------------------------------------- | -------------------- | ------------------------------------------ | -------------- | --------------------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------- | --------------- | --------- |
-| [Search recipes](https://github.com/MESW-LES-2025/B/issues/15) | Verify recipe search | Check filtering by title, author, or level | User logged in | 1. Log in<br>2. Navigate to search<br>3. Enter filters<br>4. Execute search | Title: Pasta<br>Author: John<br>Level: Easy | Results contain only recipes matching filters | Correct results | Pass      |
+| [Search recipes](https://github.com/MESW-LES-2025/B/issues/15) | Verify recipe search | Check filtering by title, cook time or level | User logged in | 1. Log in<br>2. Navigate to search<br>3. Enter filters<br>4. Execute search | Title: Pasta<br>Author: John<br>Level: Easy | Results contain only recipes matching filters | Correct results | Pass      |
 
 ---
 
@@ -134,7 +134,7 @@
 
 | User Story                                                   | Test Scenario      | Test Case                                      | Pre-Conditions | Test Step                                                                  | Test Data                  | Expected Result                     | Actual Results | Pass/Fail |
 | ------------------------------------------------------------ | ------------------ | ---------------------------------------------- | -------------- | -------------------------------------------------------------------------- | -------------------------- | ----------------------------------- | -------------- | --------- |
-| [Search users](https://github.com/MESW-LES-2025/B/issues/16) | Verify user search | Check filtering by name, skill level, location | User logged in | 1. Log in<br>2. Go to user search<br>3. Enter filters<br>4. Execute search | Maria<br>Advanced<br>Porto | Results display only matching users | Correct        | Pass      |
+| [Search users](https://github.com/MESW-LES-2025/B/issues/16) | Verify user search | Check filtering by name, username or skill level | User logged in | 1. Log in<br>2. Go to user search<br>3. Enter filters<br>4. Execute search | Maria<br>Advanced<br>Porto | Results display only matching users | Correct        | Pass      |
 
 ---
 
