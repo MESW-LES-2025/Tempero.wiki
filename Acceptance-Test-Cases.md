@@ -182,10 +182,10 @@
 | [See a recipe](https://github.com/MESW-LES-2025/Tempero/issues/62) | View the “Salmão no Forno com Limão e Ervas” recipe with all core details |   1. Application is deployed and accessible. 2. User account exists with valid credentials. 3. Recipe “Salmão no Forno com Limão e Ervas” exists in the database and is visible in search. | 1. Open the Tempero application in a web browser.<br>2. On the login screen, enter the provided email and password and click **Login**.<br>3. Navigate to the **Search** page/section.<br>4. In the search input, type **“Salmão no Forno com Limão e Ervas”** and submit the search.<br>5. In the search results, click on the recipe titled **“Salmão no Forno com Limão e Ervas”**.<br>6. On the recipe page, visually check that the following are displayed:<br>&nbsp;&nbsp;a. Recipe title.<br>&nbsp;&nbsp;b. Recipe author (username) with a clickable link to the profile.<br>&nbsp;&nbsp;c. Main recipe image (if available).<br>&nbsp;&nbsp;d. Recipe description.<br>&nbsp;&nbsp;e. List of ingredients with name, quantity, and unit.<br>&nbsp;&nbsp;f. List of steps/instructions in the correct order.<br>&nbsp;&nbsp;g. Tags associated with the recipe.<br>7. (Responsiveness) Resize the browser window / use dev tools to simulate mobile and tablet and verify that the layout adapts correctly and all the above elements remain visible and usable. | **Login credentials:**<br>- Email: `temperoteam@gmail.com`<br>- Password: `123TastyFood`<br><br>**Search term:**<br>- `Salmão no Forno com Limão e Ervas` | The recipe page displays the title, author, image, description, ingredients, steps, and tags correctly and responsively. | TBD           | TBD      |
 
 ---
-
+## See a recipe review
 
 User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail
 -- | -- | -- | -- | -- | -- | -- | -- | --
 [See a recipe review](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=140759471&issue=MESW-LES-2025%7CTempero%7C68) | Verify review display functionality | Check that recipe reviews show title, rating, and comment | User is on a recipe details page with reviews available | 1. Navigate to Recipe Details page2. Scroll to Reviews section3. Observe displayed review elements | Recipe ID: 2045 | Recipe title, review comment, and star rating are correctly displayed for each review | As expected | Pass
 
-</body></html>
+---
