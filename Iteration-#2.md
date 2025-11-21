@@ -25,8 +25,7 @@ In the beginning of this iteration, we planned to implement the features describ
 
 We ended up implementing almost every one of them. The only one that is not finished yet is the profile page because the recipes and reviews are still hard coded and the page needs to show the number of followers and following. In total we completed 23 story points and 5 user stories.<br>
 
-<img width="862.66" height="573.33" alt="image" src="https://github.com/user-attachments/assets/82a6c308-866b-4d02-a27f-ac41a4aa9435" />
-
+<img width="710" height="538.66" alt="image" src="https://github.com/user-attachments/assets/1845521a-0d2f-4f93-a1f5-cb48c80b7973" />
 
 
 
