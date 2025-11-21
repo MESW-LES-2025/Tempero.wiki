@@ -7,7 +7,7 @@ The demo video presents the functionalities implemented during Sprint #2, includ
 
 
 ### Textual description
-The **goal for this sprint** was to deliver user authentication and initial profile features so a user can register, login and manage their profile for the first time.<br>
+The **goal for this sprint** was to deliver the basic social media functionalities: Following users, seeing their profiles, posting(recipes, lists, comments) and reviewing user posts (which can be recipes.<br>
 During this sprint, the team built and integrated the full authentication and onboarding flow:
 * Supabase authentication (sign-up, login, logout, reset password, confirmation email).
 * Persistent session handling in the frontend.
