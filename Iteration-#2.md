@@ -7,16 +7,17 @@ The demo video presents the functionalities implemented during Sprint #2, includ
 
 
 ### Textual description
-The **goal for this sprint** was to deliver the basic social media functionalities: Following users, seeing their profiles, posting(recipes, lists, comments) and reviewing user posts (which can be recipes.<br>
-During this sprint, the team built and integrated the full authentication and onboarding flow:
-* Supabase authentication (sign-up, login, logout, reset password, confirmation email).
-* Persistent session handling in the frontend.
-* User profile page displaying real-time data from profiles table.
-* Edit profile allowing users to update their own information.
-* Navigation bar that reacts to auth state (logged in vs logged out).
-* New User Quiz that determines the initial level of cooking of a user.<br>
+The goal for this sprint was to expand the social and content-creation features of the platform, enabling users not only to interact with recipes but also with each other. Building on the authentication and onboarding foundation from Sprint 1, the team delivered a complete set of recipe-related features and the first iteration of social interactions between users.
 
-UX improvements include form validation, success/error messages, loading feedback and consistent Tailwind styling.
+During this sprint, the team implemented and integrated multiple core components:
+
+* **Recipe interactions:** Users can now upload, edit, and delete their own recipes. Individual recipe pages are fully functional and display real data from the database.
+* **User content on profiles:** Profile pages now show recipes and reviews fetched dynamically from the backend (no more hardcoding).
+* **Social features:** Users can search for other users and follow them. This lays the groundwork for a future social feed.
+* **Search functionality:** Global search now allows users to look up recipes and other users.
+* **UI/UX enhancements:** Profile page layout has been reworked for clarity, and profile pictures now follow the mockups. Cooking level now displays correctly.
+
+Overall, this sprint focused on transforming the platform into an interactive, content-driven environment, bridging the gap between user identity (Sprint 1) and user activity (Sprint 2).
 
 ### Planned vs effective
 In the beginning of this iteration, we planned to implement the features in the sprint backlog and finish the ones in progress:<br>
