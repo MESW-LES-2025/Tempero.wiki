@@ -26,6 +26,10 @@ Here we write upgrading notes for brands. It's a team effort to make them as str
 * Users can upload a recipe: [Upload a recipe](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133184065&issue=MESW-LES-2025%7CTempero%7C7); 
 * Users can delete a recipe: [Delete a recipe](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133182626&issue=MESW-LES-2025%7CTempero%7C3); 
 * Users can edit a recipe: [Edit a recipe](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133182330&issue=MESW-LES-2025%7CTempero%7C2); 
+* **Automated acceptance tests** covering login and all profile page functionalities;
+* **Unit tests** for core features across the codebase;
+* New CI pipeline to run tests and build artifacts on pull requests targeting staging and main;
+* Deployment pipeline that automatically deploys all commits pushed to main.
 
 **Changed**
 * Profile page user card layout;
