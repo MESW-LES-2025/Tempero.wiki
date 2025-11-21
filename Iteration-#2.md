@@ -16,6 +16,10 @@ During this sprint, the team implemented and integrated multiple core components
 * **Social features:** Users can search for other users and follow them. This lays the groundwork for a future social feed.
 * **Search functionality:** Global search now allows users to look up recipes and other users.
 * **UI/UX enhancements:** Profile page layout has been reworked for clarity, and profile pictures now follow the mockups. Cooking level now displays correctly.
+* **Automated acceptance tests** covering login and all profile page functionalities;
+* **Unit tests** for core features across the codebase;
+* **New CI pipeline** to run tests and build artifacts on pull requests targeting staging and main;
+* **Deployment pipeline** that automatically deploys all commits pushed to main.
 
 Overall, this sprint focused on transforming the platform into an interactive, content-driven environment, bridging the gap between user identity (Sprint 1) and user activity (Sprint 2).
 
