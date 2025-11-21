@@ -33,6 +33,10 @@
 ### Thematic list
 <img width="662.66" height="327.33" alt="image" src="https://github.com/user-attachments/assets/b13ced26-3fbe-4a48-a42d-0b006b1f1893" />
 
+### Users public lists
+<img width="780.66" height="336" alt="image" src="https://github.com/user-attachments/assets/e87af82f-ad02-4d01-a757-4aa46ee52bd9" />
+
+
 
 
 
