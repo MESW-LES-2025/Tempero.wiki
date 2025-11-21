@@ -19,11 +19,11 @@ During this sprint, the team built and integrated the full authentication and on
 UX improvements include form validation, success/error messages, loading feedback and consistent Tailwind styling.
 
 ### Planned vs effective
-In the beginning of this iteration, we planned to implement the features described by the following user stories:<br>
+In the beginning of this iteration, we planned to implement the features in the sprint backlog and finish the ones in progress:<br>
 
 <img width="853.33" height="457.33" alt="image" src="https://github.com/user-attachments/assets/a77c3ec0-b369-4852-9998-4c5605f8a398" />
 
-We ended up implementing almost every one of them. The only one that is not finished yet is the profile page because the recipes and reviews are still hard coded and the page needs to show the number of followers and following. In total we completed 23 story points and 5 user stories.<br>
+We ended up implementing almost every one of them. The only one that was not started is the list of favorite recipes and we plan to do it next iteration. In total we completed 64 story points and 10 user stories.<br>
 
 <img width="710" height="538.66" alt="image" src="https://github.com/user-attachments/assets/1845521a-0d2f-4f93-a1f5-cb48c80b7973" />
 
