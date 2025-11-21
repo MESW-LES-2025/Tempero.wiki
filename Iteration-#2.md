@@ -21,7 +21,8 @@ UX improvements include form validation, success/error messages, loading feedbac
 ### Planned vs effective
 In the beginning of this iteration, we planned to implement the features in the sprint backlog and finish the ones in progress:<br>
 
-<img width="792" height="529" alt="image" src="https://github.com/user-attachments/assets/6eb400b1-b15c-4993-afc1-a8232fd8b99f" />
+![Board-Sprint 2 (Start)](https://github.com/user-attachments/assets/b56222f6-1847-4923-a2b4-e3992110863b)
+
 
 We ended up implementing almost every one of them. The only one that was not started is the list of favorite recipes and we plan to do it next iteration. In total we completed 64 story points and 10 user stories.<br>
 
