@@ -21,7 +21,7 @@ UX improvements include form validation, success/error messages, loading feedbac
 ### Planned vs effective
 In the beginning of this iteration, we planned to implement the features described by the following user stories:<br>
 
-<img src="https://github.com/user-attachments/assets/a839667c-68a6-4b21-bf1d-47c6f00dfd7e" width="800"><br>
+<img width="853.33" height="457.33" alt="image" src="https://github.com/user-attachments/assets/a77c3ec0-b369-4852-9998-4c5605f8a398" />
 
 We ended up implementing almost every one of them. The only one that is not finished yet is the profile page because the recipes and reviews are still hard coded and the page needs to show the number of followers and following. In total we completed 23 story points and 5 user stories.<br>
 
