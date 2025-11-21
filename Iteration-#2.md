@@ -34,18 +34,22 @@ We ended up implementing almost every one of them. The only one that was not sta
 <img width="938" height="795" alt="Captura de ecrã 2025-11-21, às 16 32 44" src="https://github.com/user-attachments/assets/40d8bc76-b1c6-4dd7-ac4e-5ad95402e7b0" />
 
 
-
-
 ## Sprint retrospective
 ### What went well?
-* The tasks were well assigned and the team had efficient collaboration. 
-* UI and UX consistency using Tailwind and reusable components.
-* Supabase integration was successful and stable.
-* The communication was efficient between all team members.
+* The team collaborated very well, with members consistently going above and beyond—even taking initiative on tasks not originally specified.
+* Strong process improvements were made: the team now has a proper staging environment (development branch), and only release-ready versions are merged into main.
+* The main branch is now protected and can only receive changes from staging, improving safety and version control discipline.
+* CI/CD was successfully implemented, bringing automated testing, building, and deployment into the workflow.
+* Project traceability improved significantly, with acceptance criteria now linked directly inside user story specifications, making navigation through the repository much easier.
+* Team communication was open and healthy—everyone felt comfortable asking questions, raising doubts, and discussing issues.
 
 ### What should we do better next sprint?
-* Improve documentation flow.
+* While going above and beyond is positive, it sometimes caused gaps in project documentation — we need to ensure all unexpected work is properly recorded.
+* We must be more rigorous with branch usage and strictly follow the branching strategy (staging → main).
+* Since the CI pipeline is new, team members need to adopt the habit of running npm run build locally to catch TypeScript and build-time errors before pushing.
+* Taking initiative outside the planned scope occasionally introduced conflicts or unstable code, requiring reversions — we should coordinate better before adding unplanned features.
+* We should continue performing code reviews before merging to main, keeping quality and stability consistent.
 
 ### What is still puzzling us 
-During this sprint, we realized there are still some uncertainties regarding our deployment and media strategy.
-We’re not yet sure how we’ll store and serve images efficiently, whether to rely fully on Supabase Storage or integrate an external CDN.  And we also haven’t decided how to publish the website, since Supabase doesn’t host frontends directly. We’re considering options like Vercel or Netlify for deployment.
+* Although we now have automated tests and a functional CI pipeline, we still haven’t fully defined when each type of test should run (unit tests, acceptance tests, full pipeline stages). Our current setup is a mid-development version, and the final strategy is still unclear.
+* The gamification aspect of the application remains uncertain. We need deeper discussions on how user evolution, progression, and engagement mechanics should work so we can design a coherent system.
