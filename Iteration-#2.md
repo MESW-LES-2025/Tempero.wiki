@@ -26,7 +26,8 @@ In the beginning of this iteration, we planned to implement the features in the 
 
 We ended up implementing almost every one of them. The only one that was not started is the list of favorite recipes and we plan to do it next iteration. In total we completed 64 story points and 10 user stories.<br>
 
-<img width="710" height="538.66" alt="image" src="https://github.com/user-attachments/assets/1845521a-0d2f-4f93-a1f5-cb48c80b7973" />
+<img width="938" height="795" alt="Captura de ecrã 2025-11-21, às 16 32 44" src="https://github.com/user-attachments/assets/40d8bc76-b1c6-4dd7-ac4e-5ad95402e7b0" />
+
 
 
 
