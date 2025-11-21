@@ -1,7 +1,7 @@
 # Iteration #2
 ## Sprint review
 ### Video/screencast/demo
-The demo video presents the functionalities implemented during Sprint #1, including viewing other users profiles, follow other users, view users public lists, search users, search recipes and finally see, upload, edit and delete recipes. We also finished the profile page that was initialized in the iteration #1.<br>
+The demo video presents the functionalities implemented during Sprint #2, including viewing other users profiles, follow other users, view users public lists, search users, search recipes and finally see, upload, edit and delete recipes. We also finished the profile page that was initialized in the iteration #1.<br>
 
 **Description of the video:**<br>
 
