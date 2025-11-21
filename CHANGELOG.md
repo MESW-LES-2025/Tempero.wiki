@@ -32,6 +32,7 @@ Here we write upgrading notes for brands. It's a team effort to make them as str
 
 **Fixed**
 * Profile page now displays level correctly: [Profile Page](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133257483&issue=MESW-LES-2025%7CTempero%7C14);
+* Recipes and reviews in profile page are not hard coded anymore;
 * Profile picture display according to mockup; 
 
 ## [Sprint 1] - 2025-11-7
@@ -42,6 +43,7 @@ Here we write upgrading notes for brands. It's a team effort to make them as str
 * A nav bar is visible to facilitate navigation: [Navbar](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=136240869&issue=MESW-LES-2025%7CTempero%7C29); 
 * Users can change their name and bio: [Edit Profile](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133408733&issue=MESW-LES-2025%7CTempero%7C22);
 * Users can answer to quiz to get their cooking level assessment, which will be used for other features: [New User Quiz](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133255643&issue=MESW-LES-2025%7CTempero%7C12);
+* Profile page initial but reviews and recipes are hard coded: [Profile Page](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133257483&issue=MESW-LES-2025%7CTempero%7C14);
 
 **Changed**
 
