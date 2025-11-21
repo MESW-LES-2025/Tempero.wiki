@@ -12,7 +12,7 @@
 <img width="623.33" height="405.33" alt="image" src="https://github.com/user-attachments/assets/8450a31f-029e-4ba5-8ab0-2ee8e2fb3d0a" />
 
 ### [Profile page](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133257483)
-<img width="697.33" height="711.33" alt="image" src="https://github.com/user-attachments/assets/e349f471-65d6-4f09-9d73-d5af729c5c82" />
+<img width="740.66" height="481.33" alt="image" src="https://github.com/user-attachments/assets/c16a16a0-95b8-4137-8630-bc5a409c2d33" />
 
 ### Search page
 <img width="711.33" height="461.33" alt="image" src="https://github.com/user-attachments/assets/ac14d640-62d7-4f0b-923a-5e38dd3fc6c4" />
@@ -29,6 +29,10 @@
 ### [Recipe edit](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=133182330)
 
 <img width="748" height="486" alt="Captura de ecrã 2025-11-21, às 15 47 51" src="https://github.com/user-attachments/assets/431a5501-3dda-4e86-aadc-19b3ba12720d" />
+
+### Thematic list
+<img width="662.66" height="327.33" alt="image" src="https://github.com/user-attachments/assets/b13ced26-3fbe-4a48-a42d-0b006b1f1893" />
+
 
 
 
