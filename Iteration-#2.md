@@ -49,6 +49,7 @@ We ended up implementing almost every one of them. The only one that was not sta
 * Since the CI pipeline is new, team members need to adopt the habit of running npm run build locally to catch TypeScript and build-time errors before pushing.
 * Taking initiative outside the planned scope occasionally introduced conflicts or unstable code, requiring reversions — we should coordinate better before adding unplanned features.
 * We should continue performing code reviews before merging to main, keeping quality and stability consistent.
+* Use the change log unreleased section, to document any new changes finished developing mid sprint, and assign it to the correct sprint section of the change log when done; 
 
 ### What is still puzzling us 
 * Although we now have automated tests and a functional CI pipeline, we still haven’t fully defined when each type of test should run (unit tests, acceptance tests, full pipeline stages). Our current setup is a mid-development version, and the final strategy is still unclear.
