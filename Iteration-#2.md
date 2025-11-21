@@ -1,9 +1,16 @@
 # Iteration #2
 ## Sprint review
-### Video/screencast/demo
+### [Demo video](https://youtu.be/l030beMCfkw)
 The demo video presents the functionalities implemented during Sprint #2, including viewing other users profiles, follow other users, view users public lists, search users, search recipes and finally see, upload, edit and delete recipes. We also finished the profile page that was initialized in the iteration #1.<br>
 
 **Description of the video:**<br>
+In this demo, we showcase the full workflow of the Tempero platform, covering user search, profile interactions, recipe creation, list management, and advanced filtering. The video begins with a demonstration of the user search system, including searching by name (“Gordon”), username (“masterchef”), and applying the user level filter to refine results. Each search correctly navigates to the corresponding profile, where follow and unfollow actions are shown updating live.
+
+The demo then explores user lists, opening the public list “Classics Lisboa” and viewing the recipes inside it. We also access globally available public lists through the navbar. The logged-in user proceeds to create a new private recipe list titled “Recipes to learn this weekend.”
+
+Next, the video demonstrates recipe search using both direct name queries and advanced filters such as difficulty level and cooking time. A new recipe for Carbonara is uploaded, followed by a full view of the created recipe page. The recipe is then edited to update its description and cooking time, and added to the previously created private list. Finally, the recipe is deleted from the platform.
+
+This video provides a complete overview of Tempero’s user search with level filtering, recipe management, list features, and interaction flows across the application.
 
 
 ### Textual description
