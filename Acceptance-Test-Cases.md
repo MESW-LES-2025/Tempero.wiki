@@ -189,3 +189,7 @@ User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data 
 [See a recipe review](https://github.com/orgs/MESW-LES-2025/projects/2/views/1?pane=issue&itemId=140759471&issue=MESW-LES-2025%7CTempero%7C68) | Verify review display functionality | Check that recipe reviews show title, rating, and comment | User is on a recipe details page with reviews available | 1. Navigate to Recipe Details page2. Scroll to Reviews section3. Observe displayed review elements | Recipe ID: 2045 | Recipe title, review comment, and star rating are correctly displayed for each review | As expected | Pass
 
 ---
+## Search lists
+User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Search lists | Verify list search | Check filtering by title and visibility | User logged in | 1. Log in 2. Navigate to list search 3. Enter filters 4. Execute search | Title: Quick Dinners Visibility: Following | Results display only lists matching all given filters | Correct | Pass
