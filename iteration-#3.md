@@ -1,20 +1,24 @@
 # Iteration #3
 ## Sprint review
-### Demo video 
-(Insert link here once available)
+### [Demo video](https://youtu.be/IP28uzLj2gw)
 
 The demo video presents the features implemented during Sprint #3, focusing on authentication flow improvements, dynamic layout integration, profile-driven navigation, and new UI components supporting user progression and engagement. It showcases the newly protected routes, updated navbar with real-time user data, introduction of an application-wide layout structure, and expanded recipe/review content components.
 
 **Description of the video:**<br>
 
-In this demo, we start by showcasing the new protected routing system. When attempting to access a protected page while logged out, the user is now redirected to /login. After logging in, navigation instantly switches to the full application layout, including the updated navbar and the newly introduced footer, demonstrating the clear separation between public and authenticated sections.
+In this video, we start logged out and begin by showing the landing page, including the About Us section. We then navigate to the FAQ page to display the available static content.
 
-Next, we explore the dynamic navbar, where the user’s XP, level, and chef type are displayed and automatically updated via Supabase’s real-time subscription. The XP progress bar visibly reflects user progression and refreshes on navigation, which is demonstrated by moving through multiple pages within the platform.
+After logging in, we show the home page, which is composed of three main sections: the recent activity feed with the most recent recipes and reviews, the recipe suggestion section with recommendations based on the user’s level (showing recipes from the same level and one level above), and the popular recipes section displaying recipes with high engagement.
 
-The video then introduces the Liked Recipes section, showing a user’s saved recipes fetched directly from Supabase. We also preview the new ReviewCard component, which presents reviews in a richer layout including reviewer details and recipe previews.
+Next, we demonstrate that users can search for lists in the search page.
 
-Finally, the demo highlights UI improvements in recipe cards and grids. The RecipeCard now adapts its background color based on context, and both grid and list views reflect the updated, more responsive layout. Together, these enhancements provide a more polished and cohesive user experience across the application.
+We then open a recipe, show an existing review made by another user, and leave a comment on that review. After this, we add the recipe to our favorites and show that it appears in the favorites list through the navbar.
 
+We continue by leaving a full review on the recipe. Since XP increases with every review a user submits (as if they cooked the recipe), the experience points rise, and we level up. When this happens, the system displays a level-up celebration card. We also highlight the XP bar in the navbar, which shows the user’s progress toward the next level.
+
+Then we go to the profile page and show that it is now possible to edit the profile picture by uploading a new image.
+
+Finally, we log out and demonstrate that accessing a profile page no longer works when logged out, since the routes are protected and require authentication.
 
 ### Textual description
 
