@@ -45,6 +45,11 @@
 ### [Liked recipes](https://github.com/MESW-LES-2025/Tempero/issues/9)
 <img width="720" height="465.33" alt="image" src="https://github.com/user-attachments/assets/e6daef79-040b-4dd1-9cb6-835d20ddb947" />
 
+### [Like button](https://github.com/MESW-LES-2025/Tempero/issues/74)
+<img width="972" height="628" alt="image" src="https://github.com/user-attachments/assets/efc62571-6079-4d8d-81a5-12dc05a4fda7" />
+
+
+
 
 
 
