@@ -17,21 +17,21 @@ Here we write upgrading notes for brands. It's a team effort to make them as str
 Here we write upgrading notes for brands. It's a team effort to make them as straightforward as possible.
 
 **Added**
-* Users can now receive suggestions of recipes to cook based on their experience level in the home page: https://github.com/MESW-LES-2025/Tempero/issues/10; 
-* Users can see the most recent upload and recipe reviews in a section in the home page: https://github.com/MESW-LES-2025/Tempero/issues/13; 
-* Popular recipes (based on overall recipe interaction: likes, recipe reviews) are now displayed in a section in the home page: https://github.com/MESW-LES-2025/Tempero/issues/13;
-* Users can now search for lists in the search page: https://github.com/MESW-LES-2025/Tempero/issues/73; 
-* Static pages are now available (about us, FAQ): https://github.com/MESW-LES-2025/Tempero/issues/75; 
-* The website footer is now displayed: https://github.com/MESW-LES-2025/Tempero/issues/75; 
-* Users can now review a recipe, based on the accuracy of the time it took in reality in comparison to what the uploader said, based on taste and based on how accurate the difficulty described was. They can also leave a textual description to their review: https://github.com/MESW-LES-2025/Tempero/issues/23; 
-* If a recipe has a review, users can comment on them: https://github.com/MESW-LES-2025/Tempero/issues/11; 
-* Users can now visualize the reviews left on a recipe: https://github.com/MESW-LES-2025/Tempero/issues/81; 
+* Users can now receive suggestions of recipes to cook based on their experience level in the home page:[Recipe suggestions](https://github.com/MESW-LES-2025/Tempero/issues/10); 
+* Users can see the most recent upload and recipe reviews in a section in the home page: [Recent Activity](https://github.com/MESW-LES-2025/Tempero/issues/13); 
+* Popular recipes (based on overall recipe interaction: likes, recipe reviews) are now displayed in a section in the home page: [See popular recipes](https://github.com/MESW-LES-2025/Tempero/issues/13);
+* Users can now search for lists in the search page: [Search list](https://github.com/MESW-LES-2025/Tempero/issues/73); 
+* Static pages are now available (about us, FAQ): [Static pages](https://github.com/MESW-LES-2025/Tempero/issues/75); 
+* The website footer is now displayed: [Static pages](https://github.com/MESW-LES-2025/Tempero/issues/75); 
+* Users can now review a recipe, based on the accuracy of the time it took in reality in comparison to what the uploader said, based on taste and based on how accurate the difficulty described was. They can also leave a textual description to their review: [Review a recipe](https://github.com/MESW-LES-2025/Tempero/issues/23); 
+* If a recipe has a review, users can comment on them:[Comment on a recipe](https://github.com/MESW-LES-2025/Tempero/issues/11); 
+* Users can now visualize the reviews left on a recipe:[See reviews](https://github.com/MESW-LES-2025/Tempero/issues/81); 
 * Users can now see the rating of the recipe in a card, containing quality, time and taste rating, and the average as well; 
-* When a user completes a review the xp points are increased, and a toast is shown showing how many points were raised: https://github.com/MESW-LES-2025/Tempero/issues/21; 
-* The user can now see a visualization of how far its left to reach the next level in the navbar: https://github.com/MESW-LES-2025/Tempero/issues/6;
+* When a user completes a review the xp points are increased, and a toast is shown showing how many points were raised: [Progression](https://github.com/MESW-LES-2025/Tempero/issues/21); 
+* The user can now see a visualization of how far its left to reach the next level in the navbar: [Visualization](https://github.com/MESW-LES-2025/Tempero/issues/6);
 * When a user transitions to another level, a card showing congratulations, and the new level title is shown; 
-* Users can like a recipe, therefore adding it to their favorites list: https://github.com/MESW-LES-2025/Tempero/issues/74; 
-* Users can now see their favorites list: https://github.com/MESW-LES-2025/Tempero/issues/9; 
+* Users can like a recipe, therefore adding it to their favorites list: [Like a recipe](https://github.com/MESW-LES-2025/Tempero/issues/74); 
+* Users can now see their favorites list: [See favorites list](https://github.com/MESW-LES-2025/Tempero/issues/9); 
 
 
 **Changed**
