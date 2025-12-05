@@ -193,3 +193,13 @@ User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data 
 User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Search lists | Verify list search | Check filtering by title and visibility | User logged in | 1. Log in 2. Navigate to list search 3. Enter filters 4. Execute search | Title: Quick Dinners Visibility: Following | Results display only lists matching all given filters | Correct | Pass
+
+---
+## Like a recipe
+User Story | Test Scenario | Test Case | Pre-Conditions | Test Steps | Test Data | Expected Result | Actual Results | Pass/Fail
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Favorite recipe | Verify liking a recipe | Check toggling favorite state (like/unlike) | User logged in | 1. Log in 2. Open any recipe page 3. Click the "favorite" button 4. Verify button changes to liked state 5. Click again to unlike | Recipe: Chocolate Cake | Recipe is added then removed from favorites; icon toggles accordingly | Correct | Pass
+Favorite recipe | Verify persistence | Check that favorite state persists | User logged in; recipe already liked | 1. Log in 2. Open previously liked recipe 3. Refresh page | Recipe: Chocolate Cake | Favorite icon remains in "liked" state after refresh | Correct | Pass
+Favorite recipe | Verify restriction | Check non-logged users cannot like recipes | User NOT logged in | 1. Open recipe page 2. Click the favorite button | Recipe: Chocolate Cake | User is prompted to log in; recipe is NOT favorited | Correct | Pass
+
+---
