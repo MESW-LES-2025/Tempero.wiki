@@ -42,6 +42,9 @@
 ### [Level based recipe suggestion](https://github.com/MESW-LES-2025/Tempero/issues/10)
 <img width="748" height="486" alt="Captura de ecrã 2025-12-05, às 14 47 40" src="https://github.com/user-attachments/assets/c1730994-8987-4052-a911-495ee51e2fd2" />
 
+### [Liked recipes](https://github.com/MESW-LES-2025/Tempero/issues/9)
+<img width="720" height="465.33" alt="image" src="https://github.com/user-attachments/assets/e6daef79-040b-4dd1-9cb6-835d20ddb947" />
+
 
 
 
