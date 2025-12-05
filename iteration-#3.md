@@ -41,7 +41,11 @@ Overall, this sprint strengthened the application’s architecture, making the u
 
 ### Planned vs effective
 
+<img width="1299" height="1125" alt="Board-Sprint 3 (Start)" src="https://github.com/user-attachments/assets/04023020-3a10-41ab-9135-ebc69f7e4280" />
+
 At the start of this iteration, the goal was to strengthen the app’s infrastructure and UI by implementing protected routing, creating a unified layout, enhancing the navbar with real user progression data, and improving recipe-related components.
+
+<img width="699" height="842" alt="Board-Sprint 3 (End)" src="https://github.com/user-attachments/assets/6b4b7ab2-b47a-4abc-bb5c-130a3464d447" />
 
 We successfully completed all but one feature, delivering the full routing overhaul, layout system, profile integration, and new components (LikedRecipes and ReviewCard). 
 
