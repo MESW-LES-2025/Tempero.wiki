@@ -13,6 +13,15 @@ Here we write upgrading notes for brands. It's a team effort to make them as str
 
 **Fixed**
 
+## [Sprint 3] - 2025-12-5
+Here we write upgrading notes for brands. It's a team effort to make them as straightforward as possible.
+
+**Added**
+
+**Changed**
+
+**Fixed**
+
 ## [Sprint 2] - 2025-11-21
 
 **Added**
