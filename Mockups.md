@@ -36,6 +36,12 @@
 ### Users public lists
 <img width="780.66" height="336" alt="image" src="https://github.com/user-attachments/assets/e87af82f-ad02-4d01-a757-4aa46ee52bd9" />
 
+### [User feed](https://github.com/MESW-LES-2025/Tempero/issues/13)
+<img width="748" height="486" alt="Captura de ecrã 2025-12-05, às 14 44 21" src="https://github.com/user-attachments/assets/225c783b-0c6c-464e-a98b-4bef89dc7097" />
+
+### [User feed](https://github.com/MESW-LES-2025/Tempero/issues/10)
+<img width="748" height="486" alt="Captura de ecrã 2025-12-05, às 14 47 40" src="https://github.com/user-attachments/assets/c1730994-8987-4052-a911-495ee51e2fd2" />
+
 
 
 
