@@ -1,8 +1,8 @@
-# Iteration #3
+# Iteration #4
 ## Sprint review
 ### [Demo video](link)
 
-The demo video presents the features implemented during Sprint #4, focusing on authentication flow improvements, dynamic layout integration, profile-driven navigation, and new UI components supporting user progression and engagement. It showcases the newly protected routes, updated navbar with real-time user data, introduction of an application-wide layout structure, and expanded recipe/review content components.
+The demo video presents the features implemented during Sprint #4, focusing on ...
 
 **Description of the video:**<br>
 
