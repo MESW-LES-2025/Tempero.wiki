@@ -5,13 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to a sprint based versioning.
 
 ## [Unreleased] - yyyy-mm-dd
-Here we write upgrading notes for brands. It's a team effort to make them as straightforward as possible.
 
 **Added**
+* Admins can now access a dashboard to view platform statistics (total users, recipes, reviews, pending reports): [Admin Dashboard](link-to-ticket);
+* Admins can manage user reports with filtering by content type (All, Review, Recipe, Comment, User): [Admin Dashboard](https://github.com/MESW-LES-2025/Tempero/issues/122);
+* Admins can resolve reports with options to delete content or mark as resolved: [Admin Dashboard](https://github.com/MESW-LES-2025/Tempero/issues/122);
+* Admins can view and manage all platform users: [Admin Dashboard](https://github.com/MESW-LES-2025/Tempero/issues/122);
+* Users can report inappropriate content (reviews, comments, recipes) and users: [Content Reporting](https://github.com/MESW-LES-2025/Tempero/issues/123);
+* Report submission modal with context-specific reasons for each content type: [Content Reporting](https://github.com/MESW-LES-2025/Tempero/issues/123);
+* XP progress card component now displayed on profile and home pages: [XP Display](https://github.com/MESW-LES-2025/Tempero/issues/6);
+* Database schema for reports table with RLS policies for content moderation;
+* is_admin column added to profiles table for admin access control;
 
 **Changed**
+* XP progress bar removed from navbar and moved to dedicated card component;
+* Navbar now stacks vertically on mobile devices for better responsive design;
+* Admins are now restricted from creating content (recipes, reviews, comments) to focus on moderation;
 
 **Fixed**
+* Navbar layout now properly responsive on mobile devices;
+* Removed unused state variables from navbar component;
 
 ## [Sprint 3] - 2025-12-5
 Here we write upgrading notes for brands. It's a team effort to make them as straightforward as possible.
