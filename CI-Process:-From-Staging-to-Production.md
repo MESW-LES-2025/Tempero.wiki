@@ -7,9 +7,20 @@ Our CI process is structured around two key transitions that ensure code quality
 All new features, changes, and bug fixes are developed in isolated feature branches. Once the implementation is complete, the developer opens a pull request targeting the **staging** branch. This action automatically triggers the CI pipeline, which performs the following steps:
 
 - **End-to-End (E2E) Tests**  
+
+![WhatsAppVideo2025-12-19at16 34 42-ezgif com-video-to-gif-converter (2)](https://github.com/user-attachments/assets/da36d0be-dfb1-4d26-87a8-76429ef94af4)
+
+
+
+
+
   Validates the application against the defined acceptance criteria, ensuring correct behavior from a user’s perspective.
 
-  ////Colocar aqui um gif dos acceptance cases////
+  The E2E tests run by using a remote browser option called chromium, and they are written using the cucumber framework. 
+
+  On the pipeline they run on headless mode.
+
+  
 
 - **Build and Test Stage**, composed of:
   - **Unit Tests**  
