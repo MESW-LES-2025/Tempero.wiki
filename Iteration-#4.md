@@ -36,7 +36,7 @@ Board goals description
 
 [After Sprint Board]
 
-Planned vs Effective -> In text
+Initially, we planned to implement both admin functionalities and an integrated delivery feature. The admin functionalities were successfully developed and fully implemented. However, the integrated delivery feature could not be implemented as planned. External delivery platforms such as Uber Eats do not provide open access to their systems or APIs for direct integration. As a result, the delivery feature could only be simulated. Since this would not represent a real integration, we decided not to implement it.
 
 ## Sprint retrospective
 
