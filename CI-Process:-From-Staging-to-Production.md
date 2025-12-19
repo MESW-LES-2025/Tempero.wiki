@@ -14,6 +14,12 @@ All new features, changes, and bug fixes are developed in isolated feature branc
 - **Build and Test Stage**, composed of:
   - **Unit Tests**  
     Verifies the correctness of individual components in isolation.
+
+    <img width="1438" height="836" alt="Screenshot 2025-12-19 at 16 21 52" src="https://github.com/user-attachments/assets/7f5d186b-04b4-45eb-ac6d-6ed151a379d1" />
+
+    As we develop features we run the tests locally, but the same exact process happens in the Pull Request pipeline as well
+
+
   - **Build Script Execution**  
     Ensures the application builds successfully and that no breaking changes were introduced.
 
