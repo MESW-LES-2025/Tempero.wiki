@@ -17,7 +17,7 @@ All new features, changes, and bug fixes are developed in isolated feature branc
   - **Build Script Execution**  
     Ensures the application builds successfully and that no breaking changes were introduced.
 
-   /// Colocar aqui os steps dessa pipeline 
+<img width="1419" height="490" alt="Screenshot 2025-12-19 at 15 55 58" src="https://github.com/user-attachments/assets/4bc01fb8-1c9f-4443-bb93-00b5b7963d6d" />
 
 Only after all pipeline stages pass successfully is the pull request eligible to be merged into the staging branch.
 
@@ -33,7 +33,8 @@ Once the codebase is stable and validated in the staging environment, it is read
 - **Deploying the Application**  
   Releases the validated version to end users.
 
-////Colocar aqui os steps dessa pipeline 
+<img width="1431" height="661" alt="Screenshot 2025-12-19 at 15 57 25" src="https://github.com/user-attachments/assets/30ea6d5f-0d2d-4f83-a9a4-82cce2a89185" />
+
 
 ---
 
