@@ -1,4 +1,7 @@
 # **PRODUCT VISION BOARD — Tempero**
+<img width="842" height="595" alt="Product Vision" src="https://github.com/user-attachments/assets/78b28439-5c04-4462-81cb-643fe782e2c8" />
+
+
 
 | 👁️ **VISION** | Enable people to improve their cooking skills by discovering, reviewing and sharing recipes through a social, gamified platform. <br><br>_“Cook, review and level up your culinary journey.”_ |
 |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
