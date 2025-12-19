@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## [Unreleased] - yyyy-mm-dd
 
+
+## [Sprint 4] - 2025-12-19
+
 **Added**
 * Admins can now access a dashboard to view platform statistics (total users, recipes, reviews, pending reports): [Admin Dashboard](link-to-ticket);
 * Admins can manage user reports with filtering by content type (All, Review, Recipe, Comment, User): [Admin Dashboard](https://github.com/MESW-LES-2025/Tempero/issues/122);
