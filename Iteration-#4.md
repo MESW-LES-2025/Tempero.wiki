@@ -1,10 +1,13 @@
 # Iteration #4
 ## Sprint review
-### [Demo video](link)
+### [Demo video](https://youtu.be/ET16fCyZs4c)
 
-The demo video presents the features implemented during Sprint #4, focusing on ...
+The demo video presents the features implemented during Sprint #4, focusing on the report and admin features.
 
 **Description of the video:**<br>
+The video starts by presenting the new reporting feature. A regular user is shown reporting inappropriate comments, a harassing review, and a spam post. The user also reports the profile responsible for publishing this content. Each report can be submitted using predefined reasons, or the user may select an “Other” option and provide a custom explanation.
+
+The demo then switches to the administrator profile, showcasing the new admin dashboard and the reports list. From this interface, the administrator can review the reported content, dismiss reports, or resolve them by deleting the offending content.
 
 ### Textual description
 
