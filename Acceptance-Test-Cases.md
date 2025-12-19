@@ -203,3 +203,46 @@ Favorite recipe | Verify persistence | Check that favorite state persists | User
 Favorite recipe | Verify restriction | Check non-logged users cannot like recipes | User NOT logged in | 1. Open recipe page 2. Click the favorite button | Recipe: Chocolate Cake | User is prompted to log in; recipe is NOT favorited | Correct | Pass
 
 ---
+
+## Report Inappropriate Content or Users
+
+| User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail |
+|-----------|--------------|-----------|---------------|-----------|-----------|-----------------|----------------|-----------|
+| [Report content or users](https://github.com/MESW-LES-2025/B/issues/XX) | Verify reporting functionality | Check that users can report inappropriate content or users | User logged in; viewing content not owned by them | 1. Log in<br>2. Open a recipe, review, comment, or user profile<br>3. Click **Report** button<br>4. Select a reason in the modal<br>5. Submit report | Reason: Inappropriate content | Report is submitted and stored with reporter and timestamp | Correct | Pass |
+|  | Verify report restrictions | Check users cannot report their own content | User logged in; viewing own content | 1. Log in<br>2. Open own recipe, review, comment, or profile | N/A | Report button is not visible on own content | Correct | Pass |
+|  | Verify report visibility | Check report visibility is restricted | User logged in; report previously submitted | 1. Log in<br>2. Navigate to **My Reports** | N/A | User can only see their submitted reports; reports are hidden from others | Correct | Pass |
+
+
+---
+
+## Responsive Navbar Layout
+
+| User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail |
+|-----------|--------------|-----------|---------------|-----------|-----------|-----------------|----------------|-----------|
+| [Responsive navbar](https://github.com/MESW-LES-2025/B/issues/XX) | Verify mobile responsiveness | Check navbar stacks vertically on mobile | Application deployed | 1. Open application<br>2. Resize browser to mobile width or use dev tools | Screen width < 768px | Navbar stacks vertically and all links remain accessible | Correct | Pass |
+|  | Verify desktop layout | Check navbar layout on larger screens | Application deployed | 1. Open application on desktop/tablet | Screen width ≥ 768px | Navbar displays horizontally with consistent styling | Correct | Pass |
+|  | Verify navigation usability | Check navbar remains functional | Application deployed | 1. Click all navbar links on mobile | N/A | Navigation works correctly without overlap or hidden items | Correct | Pass |
+
+
+--- 
+
+## Admin Restrictions on Content Creation
+
+| User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail |
+|-----------|--------------|-----------|---------------|-----------|-----------|-----------------|----------------|-----------|
+| [Admin restrictions](https://github.com/MESW-LES-2025/B/issues/XX) | Verify admin content restrictions | Check admin cannot create content | User logged in as admin | 1. Log in as admin<br>2. Navigate to recipe pages<br>3. Navigate to review and comment sections | Admin account | Upload Recipe, Review, and Comment inputs are hidden | Correct | Pass |
+|  | Verify admin view access | Check admin can view all content | User logged in as admin | 1. Log in as admin<br>2. Open recipes, reviews, comments, and profiles | N/A | Admin can view all content normally | Correct | Pass |
+|  | Verify consistency | Check restrictions apply across the app | User logged in as admin | 1. Navigate through all pages with content creation | N/A | Content creation UI is hidden everywhere | Correct | Pass |
+
+---
+
+## Admin Dashboard
+
+| User Story | Test Scenario | Test Case | Pre-Conditions | Test Step | Test Data | Expected Result | Actual Results | Pass/Fail |
+|-----------|--------------|-----------|---------------|-----------|-----------|-----------------|----------------|-----------|
+| [Admin dashboard](https://github.com/MESW-LES-2025/B/issues/XX) | Verify dashboard access | Check admin can access dashboard | User logged in as admin | 1. Log in as admin<br>2. Navigate to Admin Dashboard | Admin account | Admin Dashboard loads successfully | Correct | Pass |
+|  | Verify access control | Check non-admin users are blocked | User logged in as non-admin | 1. Log in as regular user<br>2. Attempt to access Admin Dashboard | Regular user | Access denied or redirected | Correct | Pass |
+|  | Verify statistics display | Check platform statistics visibility | User logged in as admin | 1. Open Admin Dashboard<br>2. View Stats section | Users, recipes, reviews, reports | Correct statistics displayed | Correct | Pass |
+|  | Verify report moderation | Check admin can manage reports | User logged in as admin; reports exist | 1. Open Reports section<br>2. Filter by content type<br>3. Resolve or delete content | Report ID: 4012 | Report resolved and content action applied | Correct | Pass |
+|  | Verify user management | Check admin can view users | User logged in as admin | 1. Open Users section | N/A | All users displayed correctly | Correct | Pass |
+
