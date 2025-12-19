@@ -31,12 +31,11 @@ Overall, this sprint introduced critical platform governance tools, improved mob
 
 ![sprint](https://github.com/user-attachments/assets/ab310142-97df-484b-aca2-0344f5642a51)
 
-
-Board goals description
-
-[After Sprint Board]
-
 Initially, we planned to implement both admin functionalities and an integrated delivery feature. The admin functionalities were successfully developed and fully implemented. However, the integrated delivery feature could not be implemented as planned. External delivery platforms such as Uber Eats do not provide open access to their systems or APIs for direct integration. As a result, the delivery feature could only be simulated. Since this would not represent a real integration, we decided not to implement it.
+
+<img width="1063.5" height="1212" alt="image" src="https://github.com/user-attachments/assets/af220679-7c84-42e7-ab38-0307481a7437" />
+
+
 
 ## Sprint retrospective
 
