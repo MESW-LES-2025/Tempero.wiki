@@ -16,11 +16,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 * XP progress card component now displayed on profile and home pages: [XP Display](https://github.com/MESW-LES-2025/Tempero/issues/6);
 * Database schema for reports table with RLS policies for content moderation;
 * is_admin column added to profiles table for admin access control;
+* Recover Password page and recovery email sends correct recovery link;
 
 **Changed**
 * XP progress bar removed from navbar and moved to dedicated card component;
 * Navbar now stacks vertically on mobile devices for better responsive design;
 * Admins are now restricted from creating content (recipes, reviews, comments) to focus on moderation;
+* Password restrictions increased (at least, one capital, one non-capital and at least one symbol or number) for increased security; 
 
 **Fixed**
 * Navbar layout now properly responsive on mobile devices;
