@@ -1,1 +1,40 @@
-123
+Our CI process is structured around two key transitions that ensure code quality, stability, and traceability throughout the delivery pipeline.
+
+---
+
+## Transition 1 – Feature Branch → Staging
+
+All new features, changes, and bug fixes are developed in isolated feature branches. Once the implementation is complete, the developer opens a pull request targeting the **staging** branch. This action automatically triggers the CI pipeline, which performs the following steps:
+
+- **End-to-End (E2E) Tests**  
+  Validates the application against the defined acceptance criteria, ensuring correct behavior from a user’s perspective.
+
+  ////Colocar aqui um gif dos acceptance cases////
+
+- **Build and Test Stage**, composed of:
+  - **Unit Tests**  
+    Verifies the correctness of individual components in isolation.
+  - **Build Script Execution**  
+    Ensures the application builds successfully and that no breaking changes were introduced.
+
+   /// Colocar aqui os steps dessa pipeline 
+
+Only after all pipeline stages pass successfully is the pull request eligible to be merged into the staging branch.
+
+---
+
+## Transition 2 – Staging → Production
+
+Once the codebase is stable and validated in the staging environment, it is ready to be promoted to production. This transition includes the following steps:
+
+- **Building the Application**
+- **Applying Database Migrations (if required)**  
+  Ensures the production database schema is aligned with the staging environment.
+- **Deploying the Application**  
+  Releases the validated version to end users.
+
+////Colocar aqui os steps dessa pipeline 
+
+---
+
+This two-step CI process provides clear traceability between code changes, automated validations, and deployments, significantly reducing risk and ensuring production stability.
