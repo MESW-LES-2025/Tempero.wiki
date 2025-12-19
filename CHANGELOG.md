@@ -30,6 +30,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 **Fixed**
 * Navbar layout now properly responsive on mobile devices;
 * Removed unused state variables from navbar component;
+* Fixed navigation into listing page; 
+* Remove likes/favorites redundancy by removing it from two possible places to like; 
 
 ## [Sprint 3] - 2025-12-5
 Here we write upgrading notes for brands. It's a team effort to make them as straightforward as possible.
