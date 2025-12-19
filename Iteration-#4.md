@@ -29,7 +29,8 @@ Overall, this sprint introduced critical platform governance tools, improved mob
 
 ### Planned vs effective
 
-<img width="1929" height="1223" alt="Screenshot 2025-12-15 at 13 23 22" src="https://github.com/user-attachments/assets/62d66b0b-b532-443e-b431-e45b4944fc08" />
+![sprint](https://github.com/user-attachments/assets/ab310142-97df-484b-aca2-0344f5642a51)
+
 
 Board goals description
 
